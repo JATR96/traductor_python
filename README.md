@@ -1,2 +1,2 @@
-# traductor_python
-Traduce documentos al español
+# Proyecto
+Proyecto con Pyrhon + Fast API + REACT
